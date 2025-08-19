@@ -1,0 +1,2 @@
+# PixelZone
+Descripciones de celulares
